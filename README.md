@@ -7,7 +7,7 @@ then make the agents prove their work with sources, tests and build gates.
 
 Open to early-career AI engineering and AI ops roles · remote US, or on-site in Los Angeles
 
-<p align="center"><img src="assets/stats.png" alt="10 products, 6 live sites, ~3,700 commits, ~7,800 tests, 6+ ideas closed at the gate (April to November 2026)" width="100%"></p>
+<p align="center"><img src="assets/stats.png" alt="10 products, 6 live sites, ~3,800 commits, ~7,900 tests, 6+ ideas closed at the gate (April to November 2026)" width="100%"></p>
 
 ## How I work
 
@@ -34,8 +34,8 @@ flowchart LR
 
 ## In production (closed source)
 
-- **[CarrierTruth](https://carriertruth.com)**: 4.5M US trucking carriers from FMCSA open data. Daily snapshot-and-diff ETL on GitHub Actions + Cloudflare D1, 713K change events (478K detected since daily tracking began in August 2026). Remote [MCP server](https://carriertruth.com/mcp) for Claude (Cloudflare Workers, Streamable HTTP): 3 read-only tools, per-IP rate limit, 29 tests.
-- **[AccessAtlas](https://verscala.com)**: accessibility-auditor directory and site scanner. Headless Chromium + axe-core on Cloudflare, Claude Haiku explains each finding, PDF fix plans. 575 agencies, 1,007 tests.
+- **[CarrierTruth](https://carriertruth.com)**: 4.5M US trucking carriers from FMCSA open data. Daily snapshot-and-diff ETL on GitHub Actions + Cloudflare D1, 736K change events (478K detected since daily tracking began in August 2026). Remote [MCP server](https://carriertruth.com/mcp) for Claude (Cloudflare Workers, Streamable HTTP): 3 read-only tools, per-IP rate limit, 29 tests.
+- **[AccessAtlas](https://verscala.com)**: accessibility-auditor directory and site scanner. Headless Chromium + axe-core on Cloudflare, Claude Haiku explains each finding, PDF fix plans. 575 agencies, 1,058 tests.
 - **[DetNav](https://detnav.com)**: multilingual public-information service, ~1,150 pages in 4 languages, Stripe and WebAuthn, CI checks for translation parity. ~480 tests.
 - **[homeequitymath](https://homeequitymath.com)**: 495 calculators and 32 unit converters (home equity, mortgage, home projects); lender rates re-verified against source pages and hidden when stale. 5,610 tests.
 - **[IV Index](https://ivindex.com)**: mobile IV therapy directory where every price carries a source and a date. 646 providers in 30 metros, 776 pages.
@@ -50,10 +50,10 @@ gantt
   dateFormat YYYY-MM-DD
   axisFormat %b
   section Live
-  DetNav            :2026-04-13, 2026-11-21
-  AccessAtlas       :2026-08-05, 2026-11-21
-  CarrierTruth      :2026-08-14, 2026-11-22
-  homeequitymath    :2026-08-29, 2026-11-21
+  DetNav            :2026-04-13, 2026-11-28
+  AccessAtlas       :2026-08-05, 2026-11-28
+  CarrierTruth      :2026-08-14, 2026-11-29
+  homeequitymath    :2026-08-29, 2026-11-28
   IV Index          :2026-08-19, 2026-11-21
   section Closed, lesson logged
   Lucralto          :crit, 2026-08-15, 2026-09-16
@@ -65,7 +65,7 @@ Case studies with screenshots, decisions and numbers: **[cases/](cases/)**
 
 ## Numbers I'm proud of
 
-- **10** products and **6** live sites since April 2026, ~3,700 commits, ~7,800 automated tests
+- **10** products and **6** live sites since April 2026, ~3,800 commits, ~7,900 automated tests
 - **6+** ideas closed at the gate before a single line of code
 - **63** tests on an open-source LLM pipeline where the model can only fail safely
 - **1.4 s** sitemap response over 4.48M rows, down from HTTP 500
