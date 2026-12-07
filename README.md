@@ -7,7 +7,7 @@ then make the agents prove their work with sources, tests and build gates.
 
 Open to early-career AI engineering and AI ops roles · remote US, or on-site in Los Angeles
 
-<p align="center"><img src="assets/stats.png" alt="10 products, 6 live sites, ~3,800 commits, ~7,900 tests, 6+ ideas closed at the gate (April to November 2026)" width="100%"></p>
+<p align="center"><img src="assets/stats.png" alt="10 products, 6 live sites, ~3,800 commits, ~7,900 tests, 6+ ideas closed at the gate (April to December 2026)" width="100%"></p>
 
 ## How I work
 
@@ -50,10 +50,10 @@ gantt
   dateFormat YYYY-MM-DD
   axisFormat %b
   section Live
-  DetNav            :2026-04-13, 2026-11-28
-  AccessAtlas       :2026-08-05, 2026-11-28
-  CarrierTruth      :2026-08-14, 2026-11-29
-  homeequitymath    :2026-08-29, 2026-11-28
+  DetNav            :2026-04-13, 2026-12-05
+  AccessAtlas       :2026-08-05, 2026-12-05
+  CarrierTruth      :2026-08-14, 2026-12-06
+  homeequitymath    :2026-08-29, 2026-12-05
   IV Index          :2026-08-19, 2026-11-21
   section Closed, lesson logged
   Lucralto          :crit, 2026-08-15, 2026-09-16
