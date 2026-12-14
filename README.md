@@ -50,10 +50,10 @@ gantt
   dateFormat YYYY-MM-DD
   axisFormat %b
   section Live
-  DetNav            :2026-04-13, 2026-12-05
-  AccessAtlas       :2026-08-05, 2026-12-05
-  CarrierTruth      :2026-08-14, 2026-12-06
-  homeequitymath    :2026-08-29, 2026-12-05
+  DetNav            :2026-04-13, 2026-12-12
+  AccessAtlas       :2026-08-05, 2026-12-12
+  CarrierTruth      :2026-08-14, 2026-12-13
+  homeequitymath    :2026-08-29, 2026-12-12
   IV Index          :2026-08-19, 2026-11-21
   section Closed, lesson logged
   Lucralto          :crit, 2026-08-15, 2026-09-16
