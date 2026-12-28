@@ -7,7 +7,7 @@ then make the agents prove their work with sources, tests and build gates.
 
 Open to early-career AI engineering and AI ops roles · remote US, or on-site in Los Angeles
 
-<p align="center"><img src="assets/stats.png" alt="10 products, 6 live sites, ~3,800 commits, ~7,900 tests, 6+ ideas closed at the gate (April to December 2026)" width="100%"></p>
+<p align="center"><img src="assets/stats.png" alt="10 products, 6 live sites, ~3,900 commits, ~7,900 tests, 6+ ideas closed at the gate (April to December 2026)" width="100%"></p>
 
 ## How I work
 
@@ -50,10 +50,10 @@ gantt
   dateFormat YYYY-MM-DD
   axisFormat %b
   section Live
-  DetNav            :2026-04-13, 2026-12-19
-  AccessAtlas       :2026-08-05, 2026-12-19
-  CarrierTruth      :2026-08-14, 2026-12-20
-  homeequitymath    :2026-08-29, 2026-12-19
+  DetNav            :2026-04-13, 2026-12-26
+  AccessAtlas       :2026-08-05, 2026-12-26
+  CarrierTruth      :2026-08-14, 2026-12-27
+  homeequitymath    :2026-08-29, 2026-12-26
   IV Index          :2026-08-19, 2026-11-21
   section Closed, lesson logged
   Lucralto          :crit, 2026-08-15, 2026-09-16
@@ -65,7 +65,7 @@ Case studies with screenshots, decisions and numbers: **[cases/](cases/)**
 
 ## Numbers I'm proud of
 
-- **10** products and **6** live sites since April 2026, ~3,800 commits, ~7,900 automated tests
+- **10** products and **6** live sites since April 2026, ~3,900 commits, ~7,900 automated tests
 - **6+** ideas closed at the gate before a single line of code
 - **63** tests on an open-source LLM pipeline where the model can only fail safely
 - **1.4 s** sitemap response over 4.48M rows, down from HTTP 500
